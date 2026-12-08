@@ -1,12 +1,12 @@
 google_scholar:
   profile_url: https://scholar.google.com/citations?user=lTKXA78AAAAJ
-  total_citations: 6034
+  total_citations: 6062
   h_index: 28
   i10_index: 59
   citations_5yr: 3691
   h_index_5yr: 23
   i10_index_5yr: 38
-  last_updated: '2026-11-23'
+  last_updated: '2026-12-07'
   citations_by_year:
     2006: 15
     2007: 33
@@ -15,58 +15,58 @@ google_scholar:
     2010: 76
     2011: 62
     2012: 83
-    2013: 115
+    2013: 116
     2014: 132
     2015: 202
-    2016: 223
+    2016: 224
     2017: 213
     2018: 294
-    2019: 251
+    2019: 250
     2020: 330
     2021: 603
-    2022: 789
-    2023: 730
-    2024: 643
-    2025: 584
-    2026: 386
+    2022: 788
+    2023: 731
+    2024: 644
+    2025: 585
+    2026: 407
   publication_count: 20
 repec:
   profile_url: https://ideas.repec.org/e/pwa88.html
   stats_url: http://logec.repec.org/RAS/pwa88.htm
   working_papers:
     count: 108
-    downloads_12mo: 82
-    downloads_total: 4920
-    abstract_views_12mo: 1109
-    abstract_views_total: 16915
+    downloads_12mo: 85
+    downloads_total: 4928
+    abstract_views_12mo: 1071
+    abstract_views_total: 16987
   journal_articles:
     count: 11
-    downloads_12mo: 4
-    downloads_total: 417
-    abstract_views_12mo: 133
-    abstract_views_total: 1682
+    downloads_12mo: 5
+    downloads_total: 418
+    abstract_views_12mo: 130
+    abstract_views_total: 1688
   books:
     count: 10
     downloads_12mo: 5
     downloads_total: 86
-    abstract_views_12mo: 70
-    abstract_views_total: 373
+    abstract_views_12mo: 68
+    abstract_views_total: 377
   chapters:
     count: 31
-    downloads_12mo: 4
+    downloads_12mo: 2
     downloads_total: 54
-    abstract_views_12mo: 89
-    abstract_views_total: 469
+    abstract_views_12mo: 90
+    abstract_views_total: 476
   software:
     count: 24
-    downloads_12mo: 136
-    downloads_total: 26993
-    abstract_views_12mo: 1267
-    abstract_views_total: 112803
-  total_downloads_12mo: 231
-  total_downloads_all_time: 32470
-  total_abstract_views_12mo: 2668
-  total_abstract_views_all_time: 132242
+    downloads_12mo: 118
+    downloads_total: 27004
+    abstract_views_12mo: 1163
+    abstract_views_total: 112862
+  total_downloads_12mo: 215
+  total_downloads_all_time: 32490
+  total_abstract_views_12mo: 2522
+  total_abstract_views_all_time: 132390
   ranking_note: Top 5% of authors by downloads and abstract views (12 months)
   rankings:
     software:
@@ -110,7 +110,7 @@ repec:
         url_12mo_downloads: https://logec.repec.org/scripts/authorstat.pf?topnum=100&sortby=ld&item=all&country=us
         url_12mo_abstract_views: https://logec.repec.org/scripts/authorstat.pf?topnum=100&sortby=la&item=all&country=us
   total_works: 184
-  last_updated: '2026-11-23'
+  last_updated: '2026-12-07'
 orcid:
   profile_url: https://orcid.org/0000-0002-3844-215X
   orcid_id: 0000-0002-3844-215X
@@ -175,7 +175,7 @@ world_bank_blogs:
   english_posts: 24
   translations: 5
   source_url: https://blogs.worldbank.org/en/team/j/joao-pedro-azevedo
-  last_updated: '2026-11-23'
+  last_updated: '2026-12-07'
   timeline:
     first_year: 2012
     latest_year: 2023
@@ -210,9 +210,9 @@ openalex:
   profile_url: https://openalex.org/A5053545142
   author: João Pedro Azevedo
   orcid: 0000-0002-3844-215X
-  total_citations: 3674
+  total_citations: 3413
   h_index: 25
-  works_count: 124
+  works_count: 127
   citations_by_year:
     1998: 0
     2002: 0
@@ -225,19 +225,19 @@ openalex:
     2009: 0
     2010: 0
     2011: 0
-    2012: 27
-    2013: 61
-    2014: 71
-    2015: 135
-    2016: 156
-    2017: 155
-    2018: 136
-    2019: 151
-    2020: 249
-    2021: 493
-    2022: 567
-    2023: 525
-    2024: 377
-    2025: 315
-    2026: 184
-  last_updated: '2026-11-23'
+    2012: 24
+    2013: 48
+    2014: 60
+    2015: 126
+    2016: 146
+    2017: 146
+    2018: 142
+    2019: 138
+    2020: 216
+    2021: 439
+    2022: 521
+    2023: 472
+    2024: 345
+    2025: 317
+    2026: 204
+  last_updated: '2026-12-07'

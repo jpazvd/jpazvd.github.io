@@ -2,7 +2,7 @@ metadata:
   user: jpazvd
   source: GitHub API
   source_url: https://github.com/jpazvd
-  last_updated: '2026-11-23T06:14:27.258673'
+  last_updated: '2026-12-07T06:14:56.857670'
   total_repositories: 33
   note: This is an auto-generated satellite database. Do not edit manually.
 repositories:
@@ -546,9 +546,9 @@ repositories:
   description: 'WBOPENDATA: Stata module to access World Bank databases'
   url: https://github.com/jpazvd/wbopendata
   language: Stata
-  stars: 47
+  stars: 48
   forks: 15
-  watchers: 47
+  watchers: 48
   topics:
   - api
   - api-wrapper
@@ -560,7 +560,7 @@ repositories:
   - sdgs
   - stata
   created_at: '2018-11-27T21:59:59Z'
-  updated_at: '2026-10-08T06:03:04Z'
+  updated_at: '2026-12-02T18:29:36Z'
   homepage: https://ideas.repec.org/c/boc/bocode/s457234.html
   open_issues: 0
   type: software
